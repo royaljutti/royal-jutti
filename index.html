@@ -116,13 +116,69 @@ margin:0;
 .cta h2{font-size:clamp(35px,5vw,58px);line-height:1;letter-spacing:-.06em}
 .cta p{font-size:13px;color:#eadbce;max-width:450px}
 .cta .btn{background:#f7f1ea;color:#24170e;border-color:white}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+
+/* CONTACT SECTION */
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:start;
+}
 .contact h2{font-size:clamp(38px,5vw,58px);line-height:1}
 .contact p{color:#999;font-size:13px}
-.contact-box{border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:12px}
-.contact-box span{font-size:9px;color:#888;letter-spacing:.2em;text-transform:uppercase;margin-top:8px}
+
+.contact-box{
+border:1px solid var(--line);
+padding:28px;
+background:var(--panel);
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+.contact-box span{
+font-size:9px;
+color:#888;
+letter-spacing:.2em;
+text-transform:uppercase;
+margin-top:8px;
+}
 .contact-box strong{font-size:18px}
-.contact-box a{font-size:12px;color:#d8c8b8;text-decoration:underline;text-underline-offset:4px}
+
+/* SOCIAL LINKS */
+.contact-socials{
+margin-top:45px;
+padding-top:30px;
+border-top:1px solid var(--line);
+}
+.contact-socials h3{
+font-size:13px;
+color:var(--tan);
+letter-spacing:.2em;
+margin:0 0 20px;
+}
+.social-links{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:12px;
+flex-wrap:wrap;
+}
+.social-links a{
+flex:1;
+min-width:150px;
+text-align:center;
+border:1px solid var(--line);
+padding:16px 12px;
+font-size:10px;
+font-weight:800;
+letter-spacing:.12em;
+transition:background .25s ease,border-color .25s ease;
+}
+.social-links a:hover{
+background:var(--tan);
+color:var(--bg);
+border-color:var(--tan);
+}
 
 /* PARTNERS SECTION */
 .partners{
@@ -162,17 +218,25 @@ transition:opacity .25s ease;
 }
 .partner-logos a:hover img{opacity:1}
 
+/* FOOTER */
 footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot strong{color:#eadbce;letter-spacing:.18em}
 
-/* BLVCKZONE CREDIT */
 .powered{
-text-align:center;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:12px;
 padding:20px 0 5px;
 color:#887664;
 font-size:10px;
 letter-spacing:.2em;
+}
+.powered img{
+width:35px;
+height:35px;
+object-fit:contain;
 }
 .powered strong{
 color:var(--tan);
@@ -194,6 +258,15 @@ font-weight:900;
 .feature-art{min-height:270px}
 .cta-in{align-items:flex-start;flex-direction:column}
 .partner-logos{gap:22px}
+.social-links{
+display:grid;
+grid-template-columns:1fr 1fr;
+}
+.social-links a{
+min-width:0;
+padding:14px 7px;
+font-size:9px;
+}
 }
 </style>
 </head>
@@ -390,33 +463,48 @@ font-weight:900;
 </div>
 </div>
 
+<!-- CONTACT -->
 <section id="contact">
-<div class="wrap contact">
+<div class="wrap">
+
+<div class="contact">
 <div>
 <div class="kicker">05 / Contact</div>
 <h2>LET'S<br>CONNECT.</h2>
-<p>For official enquiries, partnerships, sponsorships or player recruitment, contact the ROYAL JUTTI management team through our official social channels.</p>
+<p>For official enquiries, partnerships, sponsorships or player recruitment, contact the ROYAL JUTTI management team.</p>
 </div>
+
 <div class="contact-box">
 <span>Official organization</span>
 <strong>ROYAL JUTTI</strong>
+
 <span>Official tagline</span>
 <strong>ROYAL TILL THE END.</strong>
+
 <span>Game</span>
 <strong>FREE FIRE</strong>
+
 <span>Divisions</span>
 <strong>BOYS SQUAD / GIRLS SQUAD</strong>
+
 <span>Location</span>
 <strong>Nepal</strong>
-<span>Instagram</span>
-<a href="https://www.instagram.com/royaljuttigg?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Follow ROYAL JUTTI on Instagram ↗</a>
-<span>YouTube</span>
-<a href="https://youtube.com/@royaljuttiofficial?si=jehlwJwyaZU_7e-I" target="_blank" rel="noopener noreferrer">Subscribe on YouTube ↗</a>
-<span>Discord</span>
-<a href="https://discord.gg/AuxgMvrCKz" target="_blank" rel="noopener noreferrer">Join our Discord community ↗</a>
-<span>Business Email</span>
-<a href="mailto:royaljutti.np@gmail.com">royaljutti.np@gmail.com ↗</a>
 </div>
+</div>
+
+<div class="contact-socials">
+<h3>CONNECT WITH ROYAL JUTTI</h3>
+<div class="social-links">
+<a href="https://www.instagram.com/royaljuttigg?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+
+<a href="https://youtube.com/@royaljuttiofficial?si=jehlwJwyaZU_7e-I" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
+
+<a href="https://discord.gg/AuxgMvrCKz" target="_blank" rel="noopener noreferrer">DISCORD ↗</a>
+
+<a href="mailto:royaljutti.np@gmail.com">BUSINESS EMAIL ↗</a>
+</div>
+</div>
+
 </div>
 </section>
 
@@ -451,7 +539,9 @@ font-weight:900;
 </div>
 
 <div class="powered">
-POWERED BY <strong>BLVCKZONE</strong>
+<span>POWERED BY</span>
+<img src="blvckzone-logo.png" alt="BLVCKZONE logo">
+<strong>BLVCKZONE</strong>
 </div>
 </footer>
 
