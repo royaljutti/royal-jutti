@@ -223,24 +223,23 @@ footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot strong{color:#eadbce;letter-spacing:.18em}
 
+/* BLVCKZONE LOGO - MATCH PARTNER LOGO SIZE */
 .powered{
 display:flex;
 justify-content:center;
 align-items:center;
-gap:12px;
 padding:20px 0 5px;
-color:#887664;
-font-size:10px;
-letter-spacing:.2em;
 }
 .powered img{
-width:35px;
-height:35px;
+width:60px;
+height:60px;
 object-fit:contain;
+opacity:.9;
+transition:opacity .25s ease,transform .25s ease;
 }
-.powered strong{
-color:var(--tan);
-font-weight:900;
+.powered img:hover{
+opacity:1;
+transform:scale(1.1);
 }
 
 @media(max-width:760px){
@@ -496,11 +495,8 @@ font-size:9px;
 <h3>CONNECT WITH ROYAL JUTTI</h3>
 <div class="social-links">
 <a href="https://www.instagram.com/royaljuttigg?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
-
 <a href="https://youtube.com/@royaljuttiofficial?si=jehlwJwyaZU_7e-I" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
-
 <a href="https://discord.gg/AuxgMvrCKz" target="_blank" rel="noopener noreferrer">DISCORD ↗</a>
-
 <a href="mailto:royaljutti.np@gmail.com">BUSINESS EMAIL ↗</a>
 </div>
 </div>
@@ -539,9 +535,7 @@ font-size:9px;
 </div>
 
 <div class="powered">
-<span>POWERED BY</span>
-<img src="blvckzone-logo.png" alt="BLVCKZONE logo">
-<strong>BLVCKZONE</strong>
+<img src="blvckzone-logo.png" alt="BLVCKZONE">
 </div>
 </footer>
 
