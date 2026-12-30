@@ -477,9 +477,7 @@ border-color:white
 
 /* CONTACT */
 
-.contact{
-display:block;
-}
+.contact{display:block;}
 
 .contact h2{
 font-size:clamp(38px,5vw,58px);
@@ -492,21 +490,20 @@ font-size:13px;
 max-width:650px;
 }
 
-/* VERTICAL CONTACT LINKS */
+/* HORIZONTAL CONTACT LINKS */
 
 .contact-links{
-display:flex;
-flex-direction:column;
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
 gap:12px;
 margin-top:30px;
-max-width:650px;
 }
 
 .contact-links a{
 display:flex;
 flex-direction:column;
 gap:5px;
-padding:17px 22px;
+padding:17px 15px;
 background:var(--panel);
 border:1px solid var(--line);
 transition:background .25s ease,border-color .25s ease;
@@ -608,6 +605,15 @@ font-weight:800;
 letter-spacing:.2em
 }
 
+.powered a{
+display:flex;
+align-items:center;
+justify-content:center;
+transition:transform .25s ease;
+}
+
+.powered a:hover{transform:scale(1.08)}
+
 .powered img{
 width:60px;
 height:60px;
@@ -668,6 +674,13 @@ flex-direction:column
 grid-template-columns:repeat(2,minmax(0,1fr));
 gap:15px;
 }
+
+.contact-links{
+grid-template-columns:repeat(2,minmax(0,1fr));
+}
+
+.contact-links a{padding:14px 10px;}
+.contact-links strong{font-size:12px;}
 }
 </style>
 </head>
@@ -989,16 +1002,16 @@ gap:15px;
 <img src="partner1.png" alt="Future Apparel">
 </a>
 
-<a href="#" aria-label="Partner 2">
-<img src="partner2.png" alt="Partner 2">
+<a href="https://www.instagram.com/lwoxy_store/" target="_blank" rel="noopener noreferrer" aria-label="Visit LWoxy Store Instagram">
+<img src="partner2.png" alt="LWoxy Store">
 </a>
 
-<a href="#" aria-label="Partner 3">
-<img src="partner3.png" alt="Partner 3">
+<a href="https://www.instagram.com/fcg__esports/" target="_blank" rel="noopener noreferrer" aria-label="Visit FCG Esports Instagram">
+<img src="partner3.png" alt="FCG Esports">
 </a>
 
-<a href="#" aria-label="Partner 4">
-<img src="partner4.png" alt="Partner 4">
+<a href="https://www.instagram.com/blvckzone__/" target="_blank" rel="noopener noreferrer" aria-label="Visit BLVCKZONE Instagram">
+<img src="partner4.png" alt="BLVCKZONE">
 </a>
 
 </div>
@@ -1017,7 +1030,9 @@ gap:15px;
 
 <div class="powered">
 <span>POWERED BY</span>
+<a href="https://www.instagram.com/blvckzone__/" target="_blank" rel="noopener noreferrer" aria-label="Visit BLVCKZONE Instagram">
 <img src="blvckzone-logo.png" alt="BLVCKZONE">
+</a>
 </div>
 </footer>
 
