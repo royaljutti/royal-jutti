@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -477,10 +478,7 @@ border-color:white
 /* CONTACT */
 
 .contact{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:40px;
-align-items:start
+display:block;
 }
 
 .contact h2{
@@ -488,66 +486,46 @@ font-size:clamp(38px,5vw,58px);
 line-height:1
 }
 
-.contact p{color:#999;font-size:13px}
+.contact p{
+color:#999;
+font-size:13px;
+max-width:650px;
+}
 
-.contact-box{
-border:1px solid var(--line);
-padding:28px;
-background:var(--panel);
+/* VERTICAL CONTACT LINKS */
+
+.contact-links{
 display:flex;
 flex-direction:column;
-gap:12px
-}
-
-.contact-box span{
-font-size:9px;
-color:#888;
-letter-spacing:.2em;
-text-transform:uppercase;
-margin-top:8px
-}
-
-.contact-box strong{font-size:18px}
-
-/* SOCIAL LINKS */
-
-.contact-socials{
-margin-top:45px;
-padding-top:30px;
-border-top:1px solid var(--line)
-}
-
-.contact-socials h3{
-font-size:13px;
-color:var(--tan);
-letter-spacing:.2em;
-margin:0 0 20px
-}
-
-.social-links{
-display:flex;
-align-items:center;
-justify-content:space-between;
 gap:12px;
-flex-wrap:wrap
+margin-top:30px;
+max-width:650px;
 }
 
-.social-links a{
-flex:1;
-min-width:150px;
-text-align:center;
+.contact-links a{
+display:flex;
+flex-direction:column;
+gap:5px;
+padding:17px 22px;
+background:var(--panel);
 border:1px solid var(--line);
-padding:16px 12px;
-font-size:10px;
-font-weight:800;
-letter-spacing:.12em;
-transition:background .25s ease,border-color .25s ease
+transition:background .25s ease,border-color .25s ease;
 }
 
-.social-links a:hover{
-background:var(--tan);
-color:var(--bg);
-border-color:var(--tan)
+.contact-links a:hover{
+background:var(--panel2);
+border-color:var(--tan);
+}
+
+.contact-links span{
+font-size:9px;
+color:var(--tan);
+letter-spacing:.18em;
+}
+
+.contact-links strong{
+font-size:16px;
+letter-spacing:.08em;
 }
 
 /* PARTNERS */
@@ -672,7 +650,7 @@ align-items:start;
 flex-direction:column
 }
 
-.grid,.feature,.contact{grid-template-columns:1fr}
+.grid,.feature{grid-template-columns:1fr}
 
 .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 
@@ -685,17 +663,6 @@ flex-direction:column
 }
 
 .partner-logos{gap:22px}
-
-.social-links{
-display:grid;
-grid-template-columns:1fr 1fr
-}
-
-.social-links a{
-min-width:0;
-padding:14px 7px;
-font-size:9px
-}
 
 .coach-wrap{
 grid-template-columns:repeat(2,minmax(0,1fr));
@@ -898,7 +865,6 @@ gap:15px;
 
 <div class="coach-wrap">
 
-<!-- HEAD COACH -->
 <article class="player-card coach-card">
 <img src="aayush.png" alt="AAYUSH">
 <div class="player-info">
@@ -908,7 +874,6 @@ gap:15px;
 </div>
 </article>
 
-<!-- TEAM MANAGER -->
 <article class="player-card coach-card">
 <img src="umanga.png" alt="UMANGA">
 <div class="player-info">
@@ -918,7 +883,6 @@ gap:15px;
 </div>
 </article>
 
-<!-- CONTENT CREATOR -->
 <article class="player-card coach-card">
 <img src="contentcreator.png" alt="KAANHA">
 <div class="player-info">
@@ -980,6 +944,7 @@ gap:15px;
 <!-- CONTACT -->
 <section id="contact">
 <div class="wrap">
+
 <div class="contact">
 <div>
 <div class="kicker">06 / Contact</div>
@@ -987,27 +952,28 @@ gap:15px;
 <p>For official enquiries, partnerships, sponsorships or player recruitment, contact the ROYAL JUTTI management team.</p>
 </div>
 
-<div class="contact-box">
-<span>Official organization</span>
-<strong>ROYAL JUTTI</strong>
-<span>Official tagline</span>
-<strong>ROYAL TILL THE END.</strong>
-<span>Game</span>
-<strong>FREE FIRE</strong>
-<span>Divisions</span>
-<strong>BOYS SQUAD / GIRLS SQUAD</strong>
-<span>Location</span>
-<strong>Nepal</strong>
-</div>
-</div>
+<div class="contact-links">
 
-<div class="contact-socials">
-<h3>CONNECT WITH ROYAL JUTTI</h3>
-<div class="social-links">
-<a href="https://www.instagram.com/royaljuttigg?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
-<a href="https://youtube.com/@royaljuttiofficial?si=jehlwJwyaZU_7e-I" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
-<a href="https://discord.gg/AuxgMvrCKz" target="_blank" rel="noopener noreferrer">DISCORD ↗</a>
-<a href="mailto:royaljutti.np@gmail.com">BUSINESS EMAIL ↗</a>
+<a href="https://www.instagram.com/royaljuttigg?utm_source=ig_web_button_share_sheet&amp;lqvp=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">
+<span>01 / SOCIAL MEDIA</span>
+<strong>INSTAGRAM ↗</strong>
+</a>
+
+<a href="https://youtube.com/@royaljuttiofficial?si=jehlwJwyaZU_7e-I" target="_blank" rel="noopener noreferrer">
+<span>02 / VIDEO PLATFORM</span>
+<strong>YOUTUBE ↗</strong>
+</a>
+
+<a href="https://discord.gg/AuxgMvrCKz" target="_blank" rel="noopener noreferrer">
+<span>03 / COMMUNITY</span>
+<strong>DISCORD ↗</strong>
+</a>
+
+<a href="mailto:royaljutti.np@gmail.com">
+<span>04 / BUSINESS ENQUIRIES</span>
+<strong>EMAIL ↗</strong>
+</a>
+
 </div>
 </div>
 </div>
