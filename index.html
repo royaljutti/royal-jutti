@@ -111,6 +111,28 @@ margin:0;
 .placeholder p{font-size:12px;color:#999}
 .status{font-size:9px;color:var(--tan);text-transform:uppercase;letter-spacing:.15em;border-top:1px solid var(--line);padding-top:14px}
 .roster-title{margin:55px 0 20px;font-size:24px;letter-spacing:-.03em}
+
+/* COACH */
+.coach-wrap{
+display:flex;
+justify-content:center;
+}
+.coach-card{
+width:100%;
+max-width:340px;
+}
+.coach-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+display:block;
+background:var(--panel2);
+}
+.coach-card .player-info{
+text-align:center;
+}
+
+/* CTA */
 .cta{padding:70px 0;background:#6b4527}
 .cta-in{display:flex;align-items:center;justify-content:space-between;gap:30px}
 .cta h2{font-size:clamp(35px,5vw,58px);line-height:1;letter-spacing:-.06em}
@@ -126,7 +148,6 @@ align-items:start;
 }
 .contact h2{font-size:clamp(38px,5vw,58px);line-height:1}
 .contact p{color:#999;font-size:13px}
-
 .contact-box{
 border:1px solid var(--line);
 padding:28px;
@@ -223,7 +244,7 @@ footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot strong{color:#eadbce;letter-spacing:.18em}
 
-/* BLVCKZONE LOGO - MATCH PARTNER LOGO SIZE */
+/* POWERED BY BLVCKZONE */
 .powered{
 display:flex;
 justify-content:center;
@@ -235,7 +256,6 @@ font-size:10px;
 font-weight:800;
 letter-spacing:.2em;
 }
-
 .powered img{
 width:60px;
 height:60px;
@@ -266,6 +286,7 @@ min-width:0;
 padding:14px 7px;
 font-size:9px;
 }
+.coach-card{max-width:280px}
 }
 </style>
 </head>
@@ -283,6 +304,7 @@ font-size:9px;
 <a href="#about">About</a>
 <a href="#teams">Division</a>
 <a href="#roster">Roster</a>
+<a href="#coach">Coach</a>
 <a href="#results">Results</a>
 <a href="#contact" class="nav-cta">Contact</a>
 </nav>
@@ -377,22 +399,18 @@ font-size:9px;
 <img src="sapil.png" alt="SAPIL">
 <div class="player-info"><span class="num">BOYS / 001</span><h3>SAPIL</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="blood.png" alt="BLOOD">
 <div class="player-info"><span class="num">BOYS / 002</span><h3>BLOOD</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="kaizen.png" alt="KAIZEN">
 <div class="player-info"><span class="num">BOYS / 003</span><h3>KAIZEN</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="boom.png" alt="BOOM">
 <div class="player-info"><span class="num">BOYS / 004</span><h3>BOOM</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="ledhay.png" alt="LEDHAY">
 <div class="player-info"><span class="num">BOYS / 005</span><h3>LEDHAY</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
@@ -407,27 +425,22 @@ font-size:9px;
 <img src="jessi.png" alt="JESSI">
 <div class="player-info"><span class="num">GIRLS / 001</span><h3>JESSI</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="izumi.png" alt="IZUMI">
 <div class="player-info"><span class="num">GIRLS / 002</span><h3>IZUMI</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="zosia.png" alt="ZOSIA">
 <div class="player-info"><span class="num">GIRLS / 003</span><h3>ZOSIA</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="amy.png" alt="AMY">
 <div class="player-info"><span class="num">GIRLS / 004</span><h3>AMY</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="aerin.png" alt="AERIN">
 <div class="player-info"><span class="num">GIRLS / 005</span><h3>AERIN</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
 </article>
-
 <article class="player-card">
 <img src="savyeonie.png" alt="SAVYEONIE">
 <div class="player-info"><span class="num">GIRLS / 006</span><h3>SAVYEONIE</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
@@ -437,10 +450,34 @@ font-size:9px;
 </div>
 </section>
 
+<!-- COACH -->
+<section id="coach">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="kicker">04 / Team Management</div>
+<h2>OUR COACH</h2>
+</div>
+<p>Guiding both squads. One vision. One Royal standard.</p>
+</div>
+
+<div class="coach-wrap">
+<article class="player-card coach-card">
+<img src="aayush.png" alt="AAYUSH">
+<div class="player-info">
+<span class="num">ROYAL JUTTI / COACH</span>
+<h3>AAYUSH</h3>
+<p>HEAD COACH • ROYAL JUTTI</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
 <section id="results">
 <div class="wrap">
 <div class="section-head">
-<div><div class="kicker">04 / Competitive record</div><h2>RESULTS & NEWS</h2></div>
+<div><div class="kicker">05 / Competitive record</div><h2>RESULTS & NEWS</h2></div>
 <p>Competition updates, tournament placements and organization announcements.</p>
 </div>
 <div class="cards">
@@ -465,27 +502,21 @@ font-size:9px;
 <!-- CONTACT -->
 <section id="contact">
 <div class="wrap">
-
 <div class="contact">
 <div>
-<div class="kicker">05 / Contact</div>
+<div class="kicker">06 / Contact</div>
 <h2>LET'S<br>CONNECT.</h2>
 <p>For official enquiries, partnerships, sponsorships or player recruitment, contact the ROYAL JUTTI management team.</p>
 </div>
-
 <div class="contact-box">
 <span>Official organization</span>
 <strong>ROYAL JUTTI</strong>
-
 <span>Official tagline</span>
 <strong>ROYAL TILL THE END.</strong>
-
 <span>Game</span>
 <strong>FREE FIRE</strong>
-
 <span>Divisions</span>
 <strong>BOYS SQUAD / GIRLS SQUAD</strong>
-
 <span>Location</span>
 <strong>Nepal</strong>
 </div>
@@ -500,7 +531,6 @@ font-size:9px;
 <a href="mailto:royaljutti.np@gmail.com">BUSINESS EMAIL ↗</a>
 </div>
 </div>
-
 </div>
 </section>
 
