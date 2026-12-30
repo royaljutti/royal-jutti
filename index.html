@@ -71,6 +71,41 @@ section{padding:90px 0;border-bottom:1px solid #292019}
 .stat span{font-size:9px;color:#888;letter-spacing:.15em}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .placeholder{border:1px solid #493321;background:var(--panel);padding:24px;min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+
+/* PLAYER PHOTO CARDS */
+.player-card{
+border:1px solid var(--line);
+background:var(--panel);
+overflow:hidden;
+transition:transform .25s ease,border-color .25s ease;
+}
+.player-card:hover{
+transform:translateY(-5px);
+border-color:var(--tan);
+}
+.player-card img{
+width:100%;
+aspect-ratio:4/5;
+object-fit:cover;
+display:block;
+background:var(--panel2);
+}
+.player-info{padding:17px 20px}
+.player-info .num{
+font-size:10px;
+color:var(--tan);
+letter-spacing:.15em;
+}
+.player-info h3{
+font-size:21px;
+margin:8px 0 2px;
+}
+.player-info p{
+font-size:11px;
+color:var(--muted);
+margin:0;
+}
+
 .placeholder .num{font-size:10px;color:var(--tan);letter-spacing:.15em}
 .placeholder h3{font-size:20px;margin:10px 0}
 .placeholder p{font-size:12px;color:#999}
@@ -117,9 +152,7 @@ width:65px;
 height:65px;
 transition:transform .25s ease;
 }
-.partner-logos a:hover{
-transform:scale(1.1);
-}
+.partner-logos a:hover{transform:scale(1.1)}
 .partner-logos img{
 width:60px;
 height:60px;
@@ -127,13 +160,12 @@ object-fit:contain;
 opacity:.9;
 transition:opacity .25s ease;
 }
-.partner-logos a:hover img{
-opacity:1;
-}
+.partner-logos a:hover img{opacity:1}
 
 footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot strong{color:#eadbce;letter-spacing:.18em}
+
 @media(max-width:760px){
 .wrap{width:calc(100% - 34px)}
 .links{display:none;position:absolute;top:76px;left:0;right:0;background:#17110c;padding:22px;flex-direction:column;align-items:flex-start}
@@ -143,7 +175,8 @@ footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 .hero-content{padding:90px 0}
 .hero-mark{width:180px;right:-25px;top:18%;opacity:.18}
 .section-head{align-items:start;flex-direction:column}
-.grid,.feature,.cards,.contact{grid-template-columns:1fr}
+.grid,.feature,.contact{grid-template-columns:1fr}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 .feature{gap:30px}
 .feature-art{min-height:270px}
 .cta-in{align-items:flex-start;flex-direction:column}
@@ -254,21 +287,67 @@ footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 
 <h3 class="roster-title" id="boys-roster">BOYS SQUAD <span style="color:#b58b68;font-size:13px">/ 05 PLAYERS</span></h3>
 <div class="cards">
-<article class="placeholder"><span class="num">BOYS / 001</span><div><h3>SAPIL</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">BOYS / 002</span><div><h3>BLOOD</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">BOYS / 003</span><div><h3>KAIZEN</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">BOYS / 004</span><div><h3>BOOM</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">BOYS / 005</span><div><h3>LEDHAY</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
+
+<article class="player-card">
+<img src="sapil.png" alt="SAPIL">
+<div class="player-info"><span class="num">BOYS / 001</span><h3>SAPIL</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="blood.png" alt="BLOOD">
+<div class="player-info"><span class="num">BOYS / 002</span><h3>BLOOD</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="kaizen.png" alt="KAIZEN">
+<div class="player-info"><span class="num">BOYS / 003</span><h3>KAIZEN</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="boom.png" alt="BOOM">
+<div class="player-info"><span class="num">BOYS / 004</span><h3>BOOM</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="ledhay.png" alt="LEDHAY">
+<div class="player-info"><span class="num">BOYS / 005</span><h3>LEDHAY</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
 </div>
 
 <h3 class="roster-title" id="girls-roster">GIRLS SQUAD <span style="color:#b58b68;font-size:13px">/ 06 PLAYERS</span></h3>
 <div class="cards">
-<article class="placeholder"><span class="num">GIRLS / 001</span><div><h3>JESSI</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">GIRLS / 002</span><div><h3>IZUMI</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">GIRLS / 003</span><div><h3>ZOSIA</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">GIRLS / 004</span><div><h3>AMY</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">GIRLS / 005</span><div><h3>AERIN</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
-<article class="placeholder"><span class="num">GIRLS / 006</span><div><h3>SAVYEONIE</h3><p>ROYAL JUTTI • FREE FIRE</p></div><span class="status">Official roster</span></article>
+
+<article class="player-card">
+<img src="jessi.png" alt="JESSI">
+<div class="player-info"><span class="num">GIRLS / 001</span><h3>JESSI</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="izumi.png" alt="IZUMI">
+<div class="player-info"><span class="num">GIRLS / 002</span><h3>IZUMI</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="zosia.png" alt="ZOSIA">
+<div class="player-info"><span class="num">GIRLS / 003</span><h3>ZOSIA</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="amy.png" alt="AMY">
+<div class="player-info"><span class="num">GIRLS / 004</span><h3>AMY</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="aerin.png" alt="AERIN">
+<div class="player-info"><span class="num">GIRLS / 005</span><h3>AERIN</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
+<article class="player-card">
+<img src="savyeonie.png" alt="SAVYEONIE">
+<div class="player-info"><span class="num">GIRLS / 006</span><h3>SAVYEONIE</h3><p>ROYAL JUTTI • FREE FIRE</p></div>
+</article>
+
 </div>
 </div>
 </section>
@@ -328,28 +407,23 @@ footer{padding:28px 0;color:#888;font-size:10px;letter-spacing:.1em}
 </div>
 </section>
 
-<!-- OUR PARTNERS - ABOVE FOOTER -->
+<!-- OUR PARTNERS -->
 <section class="partners" id="partners">
 <div class="wrap">
 <h2>OUR PARTNERS</h2>
 <div class="partner-logos">
-
 <a href="https://futureapparel.com.np/" target="_blank" rel="noopener noreferrer" aria-label="Visit Future Apparel">
 <img src="partner1.png" alt="Future Apparel">
 </a>
-
 <a href="#" aria-label="Partner 2">
 <img src="partner2.png" alt="Partner 2">
 </a>
-
 <a href="#" aria-label="Partner 3">
 <img src="partner3.png" alt="Partner 3">
 </a>
-
 <a href="#" aria-label="Partner 4">
 <img src="partner4.png" alt="Partner 4">
 </a>
-
 </div>
 </div>
 </section>
